@@ -183803,8 +183803,8 @@
     }
   },
   "2026-10-21": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 1022.32,
     "signals": {
       "close": 22811.35,
       "high": 23120.9,
@@ -183845,7 +183845,7 @@
   },
   "2026-10-22": {
     "fii": "selling",
-    "fii_value": null,
+    "fii_value": -3458.7,
     "signals": {
       "close": 22687.65,
       "high": 22785.0,
@@ -183885,8 +183885,8 @@
     }
   },
   "2026-10-23": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 887.65,
     "signals": {
       "close": 22600.0,
       "high": 22787.25,
@@ -183926,8 +183926,8 @@
     }
   },
   "2026-10-26": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "selling",
+    "fii_value": -1462.49,
     "signals": {
       "close": 22753.2,
       "high": 22753.2,
@@ -183967,8 +183967,8 @@
     }
   },
   "2026-10-27": {
-    "fii": "selling",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 4240.39,
     "signals": {
       "close": 22749.75,
       "high": 22829.75,
@@ -184008,8 +184008,8 @@
     }
   },
   "2026-10-28": {
-    "fii": "selling",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 871.83,
     "signals": {
       "close": 22698.85,
       "high": 22778.05,
@@ -184049,8 +184049,8 @@
     }
   },
   "2026-10-29": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "selling",
+    "fii_value": -943.6,
     "signals": {
       "close": 22936.75,
       "high": 22961.95,
@@ -184090,8 +184090,8 @@
     }
   },
   "2026-10-30": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 3598.54,
     "signals": {
       "close": 23053.1,
       "high": 23118.1,
@@ -184132,7 +184132,7 @@
   },
   "2026-11-02": {
     "fii": "buying",
-    "fii_value": null,
+    "fii_value": 3114.68,
     "signals": {
       "close": 23440.8,
       "high": 23440.8,
@@ -184173,7 +184173,7 @@
   },
   "2026-11-03": {
     "fii": "buying",
-    "fii_value": null,
+    "fii_value": 6836.81,
     "signals": {
       "close": 23810.85,
       "high": 23810.85,
@@ -184213,8 +184213,8 @@
     }
   },
   "2026-11-04": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 7284.03,
     "signals": {
       "close": 23960.6,
       "high": 23960.6,
@@ -184255,7 +184255,7 @@
   },
   "2026-11-05": {
     "fii": "buying",
-    "fii_value": null,
+    "fii_value": 14974.68,
     "signals": {
       "close": 24536.6,
       "high": 24579.9,
@@ -184295,8 +184295,8 @@
     }
   },
   "2026-11-06": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 13749.82,
     "signals": {
       "close": 25030.35,
       "high": 25030.35,
@@ -184337,7 +184337,7 @@
   },
   "2026-11-09": {
     "fii": "buying",
-    "fii_value": null,
+    "fii_value": 7212.22,
     "signals": {
       "close": 25044.65,
       "high": 25084.05,
@@ -184377,8 +184377,8 @@
     }
   },
   "2026-11-11": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 12563.33,
     "signals": {
       "close": 25255.05,
       "high": 25424.35,
@@ -184418,8 +184418,8 @@
     }
   },
   "2026-11-12": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 7830.6,
     "signals": {
       "close": 25299.35,
       "high": 25384.8,
@@ -184459,8 +184459,8 @@
     }
   },
   "2026-11-13": {
-    "fii": "selling",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 5736.55,
     "signals": {
       "close": 25144.3,
       "high": 25246.35,
@@ -184501,7 +184501,7 @@
   },
   "2026-11-16": {
     "fii": "buying",
-    "fii_value": null,
+    "fii_value": 4864.68,
     "signals": {
       "close": 25291.1,
       "high": 25337.6,
@@ -184541,8 +184541,8 @@
     }
   },
   "2026-11-17": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 4195.38,
     "signals": {
       "close": 25387.4,
       "high": 25501.35,
@@ -184582,8 +184582,8 @@
     }
   },
   "2026-11-18": {
-    "fii": "selling",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 5866.78,
     "signals": {
       "close": 25227.95,
       "high": 25390.8,
@@ -184623,8 +184623,8 @@
     }
   },
   "2026-11-19": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 7411.41,
     "signals": {
       "close": 25514.3,
       "high": 25514.3,
@@ -184664,8 +184664,8 @@
     }
   },
   "2026-11-20": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 10308.42,
     "signals": {
       "close": 25800.6,
       "high": 25808.8,
@@ -184705,8 +184705,8 @@
     }
   },
   "2026-11-23": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 5672.99,
     "signals": {
       "close": 25349.65,
       "high": 25992.6,
@@ -184747,7 +184747,7 @@
   },
   "2026-11-25": {
     "fii": "buying",
-    "fii_value": null,
+    "fii_value": 4479.08,
     "signals": {
       "close": 25819.25,
       "high": 25951.65,
@@ -184788,7 +184788,7 @@
   },
   "2026-11-26": {
     "fii": "buying",
-    "fii_value": null,
+    "fii_value": 5843.33,
     "signals": {
       "close": 25884.5,
       "high": 25974.95,
@@ -184828,8 +184828,8 @@
     }
   },
   "2026-11-27": {
-    "fii": "selling",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 1634.33,
     "signals": {
       "close": 25607.2,
       "high": 25909.15,
@@ -184870,7 +184870,7 @@
   },
   "2026-11-30": {
     "fii": "buying",
-    "fii_value": null,
+    "fii_value": 6305.37,
     "signals": {
       "close": 26150.55,
       "high": 26150.55,
@@ -184910,16 +184910,57 @@
     }
   },
   "2026-12-01": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 604.06,
     "signals": {
-      "close": NaN,
+      "close": 25893.25,
       "high": 26077.15,
       "low": 25864.35,
+      "daily_return_pct": -0.98,
+      "options_support": null,
+      "options_resistance": null,
+      "options_max_pain": null,
+      "options_momentum": null,
+      "india_vix": 15.0,
+      "vix_regime": "low_vol",
+      "usdinr_trend": "neutral",
+      "sp500_return_pct": 0.0,
+      "sp500_cue": "neutral",
+      "intermarket_divergence": "neutral",
+      "ema20_signal": "bullish",
+      "ema200_signal": "bullish",
+      "ema20_diff_pct": 3.04,
+      "ema200_diff_pct": 7.24,
+      "ema5_signal": "bullish",
+      "rsi_value": 66.03,
+      "stochrsi_k": 12.27,
+      "stochrsi_d": 20.71,
+      "stochrsi_signal": "oversold",
+      "rsi_signal": "neutral",
+      "macd_signal": "bullish",
+      "supertrend_signal": "bullish",
+      "z_rsi": 1.416,
+      "z_stochrsi": -1.146,
+      "z_ema_diff": 1.25,
+      "z_price_ema": 1.539,
+      "z_atr": 1.115,
+      "z_vol": -0.086,
+      "z_vix": 0.0,
+      "z_bn_rel": 0.0,
+      "analogue_match": "Similar to 21 Sep 2007 (Next day went UP)"
+    }
+  },
+  "2026-12-02": {
+    "fii": "buying",
+    "fii_value": 1288.4,
+    "signals": {
+      "close": NaN,
+      "high": 25813.85,
+      "low": 25536.8,
       "daily_return_pct": NaN,
-      "options_support": 25850,
-      "options_resistance": 26000,
-      "options_max_pain": 25900,
+      "options_support": 25500,
+      "options_resistance": 25700,
+      "options_max_pain": 25700,
       "options_momentum": "bearish",
       "india_vix": 15.0,
       "vix_regime": "low_vol",
@@ -184932,19 +184973,19 @@
       "ema20_diff_pct": NaN,
       "ema200_diff_pct": NaN,
       "ema5_signal": "bullish",
-      "rsi_value": 71.26,
-      "stochrsi_k": 24.29,
-      "stochrsi_d": 24.72,
-      "stochrsi_signal": "bearish crossover",
-      "rsi_signal": "overbought",
+      "rsi_value": 66.03,
+      "stochrsi_k": 12.39,
+      "stochrsi_d": 16.62,
+      "stochrsi_signal": "oversold",
+      "rsi_signal": "neutral",
       "macd_signal": "bullish",
       "supertrend_signal": "bullish",
-      "z_rsi": 1.834,
-      "z_stochrsi": -0.78,
-      "z_ema_diff": 1.458,
+      "z_rsi": 1.412,
+      "z_stochrsi": -1.134,
+      "z_ema_diff": 1.244,
       "z_price_ema": 0.0,
-      "z_atr": 1.115,
-      "z_vol": -3.714,
+      "z_atr": 1.1,
+      "z_vol": -3.721,
       "z_vix": 0.0,
       "z_bn_rel": 0.0,
       "analogue_match": "Similar to 21 Sep 2007 (Next day went UP)"
@@ -184952,23 +184993,22 @@
   },
   "_meta": {
     "wfo_optimal_features": [
-      "chk-rsi",
       "chk-ema20",
       "chk-deltaoi"
     ],
-    "val_edge": 0.0662,
-    "val_win_rate": 93.3,
-    "val_trades": 15,
-    "oos_edge": 0.0039,
+    "val_edge": 0.0493,
+    "val_win_rate": 73.7,
+    "val_trades": 19,
+    "oos_edge": 0.0071,
     "oos_win_rate": 47.4,
     "oos_trades": 19,
     "stability": {
-      "chk-rsi": 70.0,
-      "chk-stochrsi": 13.3,
+      "chk-rsi": 73.3,
+      "chk-stochrsi": 10.0,
       "chk-ema59": 20.0,
       "chk-ema20": 46.7,
       "z_atr": 46.7,
-      "chk-deltaoi": 63.3
+      "chk-deltaoi": 66.7
     },
     "status": "SIGNAL"
   }
