@@ -184377,8 +184377,8 @@
     }
   },
   "2026-11-11": {
-    "fii": "buying",
-    "fii_value": 12563.33,
+    "fii": "neutral",
+    "fii_value": null,
     "signals": {
       "close": 25255.05,
       "high": 25424.35,
@@ -185607,8 +185607,8 @@
     }
   },
   "2026-12-24": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "selling",
+    "fii_value": -1855.15,
     "signals": {
       "close": 25280.4,
       "high": 25496.25,
@@ -185641,7 +185641,7 @@
       "z_ema_diff": -0.658,
       "z_price_ema": -0.507,
       "z_atr": 0.209,
-      "z_vol": -3.702,
+      "z_vol": -1.339,
       "z_vix": 0.0,
       "z_bn_rel": 0.0,
       "analogue_match": "Similar to 21 Sep 2007 (Next day went UP)"
