@@ -184541,8 +184541,8 @@
     }
   },
   "2026-11-17": {
-    "fii": "buying",
-    "fii_value": 4195.38,
+    "fii": "neutral",
+    "fii_value": null,
     "signals": {
       "close": 25387.4,
       "high": 25501.35,
@@ -185771,8 +185771,8 @@
     }
   },
   "2026-12-31": {
-    "fii": "neutral",
-    "fii_value": null,
+    "fii": "buying",
+    "fii_value": 1492.62,
     "signals": {
       "close": 25309.9,
       "high": 25309.9,
